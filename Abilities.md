@@ -25,3 +25,16 @@ The higher the angle of view from 30 degrees to 90 degrees (the higher you look 
 
 ## `"sound_brave_jump"`
 The sound that playing when perform `special_double_jump`.
+
+# ff2r_playanimation
+This provides `intro_playanimation` and `rage_playanimation`. Those Abilities allow bosses to perform animation or gesture. But sometimes it can be ignored.
+
+## `"intro_playanimation"` and `"rage_playanimation"`(They shared parameters)
+### `delay`
+Delay to play animation. It allow `rage_playanimation` to play successive animation.
+
+### `type`
+If value is 1, ability force specific sequence. If that's 2(default value), ability play gesture. Its value affect to `activity` parameter. Sequence keep try to finish animation if it was disrupted by another animation.
+
+### `activity`
+If `type` is 1, this parameter should be sequence name(ex. taunt01) or activity name(ex. ACT_TRANSITION). But its value is 2, parameter should be activity name. But you can add any animation to your boss model with unused activity name. This method allows to use custom animation for rage.
