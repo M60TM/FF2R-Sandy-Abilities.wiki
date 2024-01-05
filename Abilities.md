@@ -27,7 +27,7 @@ The higher the angle of view from 30 degrees to 90 degrees (the higher you look 
 The sound that playing when perform `special_double_jump`.
 
 # ff2r_playanimation
-This provides `intro_playanimation` and `rage_playanimation`. Those Abilities allow bosses to perform animation or gesture. But sometimes it can be ignored.
+This provides `intro_playanimation` and `rage_playanimation`. Those Abilities allow bosses to perform animation or gesture. But sometimes it can be ignored. `intro_playanimation` will be played on setup.
 
 ## `"intro_playanimation"` and `"rage_playanimation"`(They shared parameters)
 ### `delay`
