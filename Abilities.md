@@ -29,7 +29,4 @@ This provides `intro_playanimation` and `rage_playanimation`. Those Abilities al
 
 ## `"rage_doanimationevent"`
 
-
-# `ff2r_standard_trait`
-
 # `ff2r_tfcondition`
